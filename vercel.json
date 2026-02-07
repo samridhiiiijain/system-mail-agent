@@ -2,7 +2,7 @@
   "crons": [
     {
       "path": "/api/check_email",
-      "schedule": "*/5 * * * *"
+      "schedule": "0 9 * * *"
     }
   ],
   "functions": {
