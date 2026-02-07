@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environment variables
+.env
+token.json
+
+# Gmail API credentials
+credentials.json
+
+# Mock server and rehit-mock-api sensitive files
+mock-server/.env
+mock-server/token.json
+mock-server/__pycache__/
+rehit-mock-api/.env
+rehit-mock-api/__pycache__/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+restart_state.json
+
